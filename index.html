@@ -339,7 +339,12 @@
     @media(max-width:650px){.presenter-card{grid-template-columns:1fr;gap:14px}.presenter-visual{height:190px}.presenter-copy h2{font-size:1.12rem}}
     @media(prefers-reduced-motion:reduce){.visual-orbit,.voice-bars i{animation:none}}
 
-</style>
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
 
 <style id="portfolio-polish-2026">
 :root{--bg:#090a0c;--panel:#111318;--panel2:#171a20;--line:rgba(220,184,112,.2);--text:#f5f0e5;--muted:#b0a795;--blue:#d8b36b;--cyan:#f0d79f}
