@@ -1,0 +1,13 @@
+.git
+.github
+.vscode
+*.md
+*.log
+.DS_Store
+node_modules
+dist
+build
+Dockerfile
+.dockerignore
+prepros-6.config
+scss/
